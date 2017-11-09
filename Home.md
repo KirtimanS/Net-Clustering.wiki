@@ -38,5 +38,7 @@ vertex_7 vertex_8 vertex_4
 ```
 The first sequence of vertex_ids above is the main Spine and the second sequence is a sub-branch out of the main branch connected by ```vertex_4``` to the main branch.
 
+The output is thrown in stdout.
+
 **Caveat:** Please remember the algorithm is only guaranteed to work with connected graphs. Using it on disconnected graphs will more often than not produce undesirable results. 
 
