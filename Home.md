@@ -24,7 +24,9 @@ Here, the above means vertex_id_1 is connected via edges to vertex_id_2 and vert
 # **Output:**
 There is a two part output separted by a series of hyphens. 
 The first part gives you the vertex_id and its associated landmark like so(separated by a 0):
-```vertex_id_1 0 Landmark_1```
+```
+vertex_id_1 0 Landmark_1
+```
 
 The second part gives the information needed to construct the Sparse Net. This is as follows:
 1. The first line after vertex landmark assignment is the vertex_ids for the main Spine.
