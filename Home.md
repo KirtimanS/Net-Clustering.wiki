@@ -2,7 +2,7 @@ Welcome to the Sparse-Net-Clustering wiki!
 
 Let's get started.
 # **The Problem:**
-When we were trying to come up with a graph creation and exploration tool to turn newspaper articles into graphs, we stumbled upon a problem. We wanted to analyse different areas of graph independently so that some sense may be made out of the huge graphs that we were getting. This algorithm was created to mitigate this problem. As mentioned  initially, this algorithm decomposes graphs into clusters which can be easily analysed and identified. Something like a k-means clustering but without the coordinates of each vertex.
+When we were trying to come up with a graph creation and exploration tool to turn newspaper articles into graphs, we stumbled upon a problem. We wanted to analyse different areas of graph independently so that some sense may be made out of the huge graphs that we were getting. This algorithm was created to mitigate this problem. As mentioned  initially, this algorithm decomposes graphs into clusters which can be easily analysed and identified. A loose analogue could be the k-means clustering but without the coordinates of each vertex.
 
 # **Theory:**
 We use an algorithm that takes a graph and clusters the vertices according to their nearness(number of hops) from a cluster center(Landmark). The way in which this is done is as follows:
