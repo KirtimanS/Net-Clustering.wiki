@@ -14,7 +14,7 @@ We use an algorithm that takes a graph and clusters the vertices according to th
 5. Repeat from step 3 till an upper bound for cluster centers is reached.
 
 **Majorization:** Comparing arrays to see if all elements of one array are greater than all corresponding elements of the other array. 
-For more information on theory and proofs of the algorithm please drop an email to: kirtiman.sinha14@gmail.com
+For more information on theory and proofs of the algorithm please drop me an email.
 # **Input**
 The input is an adjacency list of a graph. The vertex_ids should be unique integers. The format would look something as below:
 ``` 
